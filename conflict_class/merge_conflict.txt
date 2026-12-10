@@ -1,4 +1,4 @@
 a file for a merge conflict
-this is my second commit by shaikzayanahmed
+this is my second commit by sarasshlok
 
 this is a new commit from new branch successfully merged
