@@ -1,4 +1,4 @@
 Branching and Merging Notes
-Author: Shaik Zayan Ahmed
+Author: Saras Shlok Mishra
 Feature branches: feature-login, feature-signup
 Version 1.0
